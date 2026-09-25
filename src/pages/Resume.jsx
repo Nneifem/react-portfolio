@@ -18,6 +18,7 @@ export default function Resume(){
                 <li>HTML</li>
                 <li>CSS</li>
                 <li>Java</li>
+                <li>C#</li>
             </ul>
         </section>
         <section className="front-end">
@@ -31,14 +32,7 @@ export default function Resume(){
                 <li>Node.js</li>
                 <li>Express</li>
                 <li>Replit</li>
-            </ul>
-        </section>
-        <section className="back-end">
-            <h4>Methods</h4>
-            <ul className="back-list">
-                <li>Object-Oriented Programming</li>
-                <li>Front-end development</li>
-                <li>UI/UX design</li>
+                <li>Unity</li>
             </ul>
         </section>
         </>
