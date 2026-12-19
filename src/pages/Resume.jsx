@@ -12,27 +12,34 @@ export default function Resume(){
         <a href={resumePdf} download='resume-pdf' target='_blank' rel='noreferrer' className="resume-link">Download my resume</a>
         <p className=""></p>
         <section className="front-end">
-            <h4>Languages</h4>
+            <h4>Front-end</h4>
             <ul className="front-list">
-                <li>JavaScript</li>
                 <li>HTML</li>
                 <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Vite</li>
+                <li>Bootstrap</li>
+            </ul>
+        </section>
+        <section className="front-end">
+            <h4>Back-end</h4>
+            <ul className="front-list">
+                <li>MySQL</li>
+                <li>Node.js</li>
+                <li>Express</li>
                 <li>Java</li>
                 <li>C#</li>
             </ul>
         </section>
         <section className="front-end">
-            <h4>Softwares</h4>
+            <h4>Design and Tools</h4>
             <ul className="front-list">
-                <li>MySQL</li>
                 <li>Figma</li>
-                <li>React</li>
-                <li>Vite</li>
-                <li>Bootstrap</li>
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>Replit</li>
                 <li>Unity</li>
+                <li>Replit</li>
+                <li>Claude</li>
+                <li>GitHub#</li>
             </ul>
         </section>
         </>
